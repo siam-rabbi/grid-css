@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .header, .nav, .main, .sidebar, .add, .footer{
+            background-color: bisque;
+            border: 2px solid gray;
+            padding: 5px;
+            border-radius: 5px;
+        }
+        .header{
+            grid-area: header;
+        }
+        .nav{
+            grid-area: nav;
+        }
+        .main{
+            grid-area: main;
+        }
+        .sidebar{
+            grid-area: sidebar;
+        }
+        .add{
+            grid-area: add;
+        }
+        .footer{
+            grid-area: footer;
+        }
+        .container{
+            display: grid;
+            gap: 15px;
+            grid-template-areas: 
+            "header header header header"
+            "nav main main sidebar"
+            "nav main main add"
+            "footer footer footer footer"
+
+            ;
+        }
+        @media screen and (max-width: 576px) {
+            .container{
+                grid-template-areas: 
+                "header"
+                "nav"
+                "main"
+                "sidebar"
+                "add"
+                "footer"
+                ;
+            }
+        }
+        @media screen and (min-width:576.1px) and (max-width:992px) {
+            .container{
+                grid-template-areas: 
+                "header header header"
+                "nav  nav nav"
+                "main main sidebar"
+                " footer footer add "
+                
+
+                
+                ;
+            }
+        }
+        
+    </style>
+
+</head>
+
+<body class="container">
+    <header class="header">
+        <h3>the header</h3>
+    </header>
+    <nav class="nav">
+        <ul>
+            <li><a href="">nav 1</a></li>
+            <li><a href="">nav 2</a></li>
+            <li><a href="">nav 3</a></li>
+        </ul>
+    </nav>
+    <main class="main">
+        <article>
+            <h3>main article 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio, dolor tenetur? Consequatur voluptatum voluptas minus quia consequuntur unde sapiente eum labore vero ex ipsum corporis possimus, accusantium dignissimos reiciendis voluptates!</p>
+        </article>
+        <article>
+            <h3>main article 2</h3>
+            <p>Pariatur repellendus culpa eveniet labore laudantium. Facere dolorum officiis nemo deserunt aut recusandae temporibus voluptatibus quidem odit natus quis assumenda, ratione voluptates ipsa aspernatur doloribus fuga perspiciatis? Vel, provident omnis!</p>
+        </article>
+
+    </main>
+    
+        <div class="sidebar">
+            <h4>sidebar</h4>
+        </div>
+        <div class="add">
+            <h4>the advertise</h4>
+        </div>
+    
+    <footer class="footer">
+        <h3>the footer</h3>
+    </footer>
+    
+</body>
+</html>
